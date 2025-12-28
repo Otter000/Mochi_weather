@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mochi Weather</title>
+  </head>
+  <body>
+    <div class="app">
+  <div class="header">
+    <h1 class="title">Mochi Weather</h1>
+    <p class="subtitle">Enter the city and the mascot will change according to the weather☀️❄️🌧️</p>
+  </div>
+
+  <div class="panel">
+    <div class="row">
+      <input id="city" class="input" placeholder="For example: Kyiv" />
+      <button id="btn" class="btn">
+        <span class="btnText">Get the weather</span>
+        <span class="btnGlow"></span>
+      </button>
+    </div>
+    <div id="status" class="status center"></div>
+  </div>
+
+  <div class="grid">
+    <div class="mascotWrap">
+      <div class="mascotGlow"></div>
+      <img id="mascot" class="mascot" />
+    </div>
+
+    <pre id="summary" class="summary center"></pre>
+  </div>
+
+  <details>
+    <summary class="center muted">JSON</summary>
+    <pre id="out"></pre>
+  </details>
+</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
